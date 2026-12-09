@@ -1,10 +1,10 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/pdfkiln/pdfkiln/releases/download/1.5.1",
+  "version": "1.6.0",
+  "url": "https://github.com/pdfkiln/pdfkiln/releases/download/1.6.0",
   "sha256": {
-    "pdfkiln-1.5.1-linux-x64.tar.gz": "7c6541c4290918ddee6517e148f09a2c9b0d39cad3b11082b12990c034938f9e",
-    "pdfkiln-1.5.1-linux-arm64.tar.gz": "93bf7dfa4979aacaec621d31666833e07a7ab589986c3cf22dc7eb8834ef430a",
-    "pdfkiln-1.5.1-macos-arm64.tar.gz": "dc18818392b0ec66fa34a1e9d6cab929510cd09f9917b7a046e69f9e47b1a6a2",
-    "pdfkiln-1.5.1-windows-x64.zip": "6b333c91e80d5f9149173513c8e0d5beeb83a556f54253376bc521a24c4a96e8"
+    "pdfkiln-1.6.0-linux-x64.tar.gz": "6b0005e7a11042910b40a2ba533b0c2926e3fa4c188cd9abcdeba3677cd343f6",
+    "pdfkiln-1.6.0-linux-arm64.tar.gz": "7e474513f82720551cf1b0a8821afb347e07d75617bdd92825e1d0d90f4e9962",
+    "pdfkiln-1.6.0-macos-arm64.tar.gz": "560e4768ea5cf104a3183d4d041c5893b4f5bc67be8b8d9eb272b3a1c1191030",
+    "pdfkiln-1.6.0-windows-x64.zip": "8d042bdfed1324269b73100fc95b41efc28f7045654bb972c96080513255b720"
   }
 }
